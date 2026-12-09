@@ -29,7 +29,14 @@ window.SESSIONS = [
       { kind: "宿題", label: "今日の議事録データベースを完成させ、テンプレート機能で自分用のテンプレートを1つ作る", note: "締め切りは第4回 12/10（木）20:00まで。スクショをDiscordの「第3回」スレッドへ" },
     ],
   },
-  { no: 4, date: "2026-12-10", title: "ビューで見せ方を変える", published: false },
+  {
+    no: 4, date: "2026-12-10", title: "ビューで見せ方を変える", sub: "タスクと議事録を1ページで見渡すハブ",
+    banner: "assets/banners/notion04.jpg", published: true,
+    items: [
+      { kind: "投影資料", label: "第4回 投影資料（スライド63枚・操作動画つき）", url: "decks/04/", note: "スマホで開き、PCでNotionを操作しながら見てください。動画はクリックで再生" },
+      { kind: "宿題", label: "1週間、毎朝ハブを開き、タスクを1件以上ボードで動かす", note: "締め切りは第5回 12/17（木）20:00まで。最終日にハブのスクショをDiscordへ" },
+    ],
+  },
   { no: 5, date: "2026-12-17", title: "データベースをつなげる", published: false },
   { no: 6, date: "2027-01-07", title: "自分だけのワークスペースを設計する", published: false },
 ];
