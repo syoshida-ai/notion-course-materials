@@ -33,7 +33,7 @@ window.SESSIONS = [
     no: 4, date: "2026-12-10", title: "ビューで見せ方を変える", sub: "タスクと議事録を1ページで見渡すハブ",
     banner: "assets/banners/notion04.jpg", published: true,
     items: [
-      { kind: "投影資料", label: "第4回 投影資料（スライド63枚・操作動画つき）", url: "decks/04/", note: "スマホで開き、PCでNotionを操作しながら見てください。動画はクリックで再生" },
+      { kind: "投影資料", label: "第4回 投影資料（スライド77枚・操作動画・ビューの説明書つき）", url: "decks/04/", note: "スマホで開き、PCでNotionを操作しながら見てください。動画はクリックで再生" },
       { kind: "宿題", label: "1週間、毎朝ハブを開き、タスクを1件以上ボードで動かす", note: "締め切りは第5回 12/17（木）20:00まで。最終日にハブのスクショをDiscordへ" },
     ],
   },
