@@ -34,7 +34,7 @@ window.SESSIONS = [
     banner: "assets/banners/notion04.jpg", published: true,
     items: [
       { kind: "投影資料", label: "第4回 投影資料（スライド65枚・完成形の動画・ビューの説明書つき）", url: "decks/04/", note: "スマホで開き、PCでNotionを操作しながら見てください。動画はクリックで再生" },
-      { kind: "宿題", label: "1週間、毎朝ハブを開き、タスクを1件以上ボードで動かす", note: "締め切りは第5回 12/17（木）20:00まで。最終日にハブのスクショをDiscordへ" },
+      { kind: "特典", label: "データベースのビューの教科書", url: "https://digirise.notion.site/Notion-4-4321fda80e7681d3ad7ecd33dcc6ef23", note: "全種類のビューと、フィルター・並べ替え・グループ・条件付きカラーをスクショつきで。見本のデータベースつき" },
     ],
   },
   { no: 5, date: "2026-12-17", title: "データベースをつなげる", published: false },
